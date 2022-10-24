@@ -7,6 +7,7 @@ Welcome to the pensive wiki!
 
 ### Pensive is a book-writing management app.
 
-1) [Background and Overview](https://github.com/imartinez921/pensive_MERN/wiki/Background-and-Overview)
-2) [Functionality and MVPs](https://github.com/imartinez921/pensive_MERN/wiki/Functionality-and-MVPs)
-3) [Technologies and Technical Challenges](https://github.com/imartinez921/pensive_MERN/wiki/Technologies-and-Technical-Challenges)
+1) [Background and Overview](https://github.com/LeonelColinaTang/pensive/wiki/Background-and-Overview)
+2) [Functionality and MVPs](https://github.com/LeonelColinaTang/pensive/wiki/Functionality-and-MVPs)
+3) [Technologies and Technical Challenges](https://github.com/LeonelColinaTang/pensive/wiki/Technologies-and-Technical-Challenges)
+4) [Group Members and Work Breakdown](https://github.com/LeonelColinaTang/pensive/wiki/Group-Members-and-Workflow)
